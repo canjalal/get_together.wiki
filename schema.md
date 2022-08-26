@@ -8,6 +8,13 @@
 | password_digest | string    | not null         |
 | location        | string    | not null         |
 | user_photo_id   | bigint    | foreign key      |
+## has many:
+* groups
+* events
+* interests (__keywords__)
+## has many through:
+* suggested groups (__groups__) through interests (__keywords__)
+* suggested events (__events__) through interests (__keywords__)
 
 # groups
 | Column Name    | Data Type | Details          |
@@ -21,6 +28,13 @@
 | url            | string    |                  |
 | owner_id       | bigint    | foreign key      |
 | visibility     | boolean   | not null         |
+## belongs to:
+* owner (__user__)
+
+## has many:
+* events
+* members (__users__)
+* group_keywords (__keywords__)
 
 # events
 | Column Name    | Data Type | Details         |
@@ -35,11 +49,23 @@
 | venue          | string    |                 |
 | group_id       | bigint    | foreign key     |
 
+## belongs to:
+* group
+
+## has many:
+* event topics (__keywords__)
+* attendees (__users__)
+
 # keywords
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
 | id          | bigint    | primary key     |
 | keyword     | string    | not null        |
+
+## has many:
+* groups
+* events
+* users
 
 # group_keywords
 | Column Name | Data Type | Details         |
@@ -48,6 +74,10 @@
 | keyword_id  | string    | foreign key     |
 | group_id    | bigint    | foreign key     |
 
+## belongs to:
+* keyword
+* group
+
 # interests
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
@@ -55,13 +85,21 @@
 | keyword_id  | bigint    | foreign key     |
 | user_id     | bigint    | foreign key     |
 
+## belongs to:
+* keyword
+* user
+
 # members
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
 | id          | bigint    | primary key |
-| member_id   | bigint    | foreign key |
+| member_id     | bigint    | foreign key |
 | title       | string    |             |
 | group_id    | bigint    | foreign key |
+
+## belongs to:
+* member (__user__)
+* group
 
 # attendees
 | Column Name | Data Type | Details     |
@@ -72,6 +110,10 @@
 | event_id    | bigint    | foreign key |
 | guest_count | integer   | not null    |
 
+## belongs to:
+* attendee (__user__)
+* event
+
 RSVP can be either Going, Not Going, or Waitlisted
 
 # saved_events
@@ -81,9 +123,17 @@ RSVP can be either Going, Not Going, or Waitlisted
 | event_id    | bigint    | foreign key |
 | user_id     | bigint    | foreign key |
 
+## belongs to:
+* event
+* user
+
 # event_topics
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
 | id          | bigint    | primary key     |
 | keyword_id  | string    | foreign key     |
 | event_id    | bigint    | foreign key     |
+
+## belongs to:
+* keyword
+* event
