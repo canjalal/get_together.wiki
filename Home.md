@@ -1,6 +1,6 @@
 Welcome to the get_together wiki!
 
-#Get Together Proposal
+# Get Together Proposal
 
 [Get Together Heroku]() (this link doesn't work yet !!!)
 
