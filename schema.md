@@ -17,7 +17,7 @@
 | description    | text      | not null         |
 | member_label   | string    |                  |
 | cover_photo_id | bigint    | foreign key      |
-| zipcode        | integer   |                  |
+| zipcode        | integer   | index            |
 | url            | string    |                  |
 | owner_id       | bigint    | foreign key      |
 | visibility     | boolean   | not null         |
