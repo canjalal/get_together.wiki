@@ -12,6 +12,7 @@
 * groups
 * events
 * interests (__keywords__)
+* owned_groups (__groups__)
 ## has many through:
 * suggested_groups (__groups__) through interests (__keywords__)
 * suggested_events (__events__) through interests (__keywords__)
@@ -28,6 +29,7 @@
 | url            | string    |                  |
 | owner_id       | bigint    | foreign key      |
 | visibility     | boolean   | not null         |
+| creation_date  | date      | not null         |
 ## belongs to:
 * owner (__user__)
 
@@ -35,6 +37,9 @@
 * events
 * members (__users__)
 * group_keywords (__keywords__)
+
+## has many through:
+* related groups (__groups__) through group_keywords (__keywords__)
 
 # events
 | Column Name    | Data Type | Details         |
