@@ -70,10 +70,16 @@
 | id          | bigint    | primary key     |
 | keyword     | string    | not null        |
 
-## has many:
-* groups
-* events
-* users
+## has one:
+* group_keywords
+* event_topics
+* interests
+
+## has many through:
+* events through event_topics
+* groups through group_keywords
+* users through interests
+
 
 # group_keywords
 | Column Name | Data Type | Details         |
