@@ -3,7 +3,7 @@
 | Column Name     | Data Type | Details          |
 |-----------------|-----------|------------------|
 | id              | bigint    | primary key      |
-| name            | string    | not null         |
+| name            | string    | not null, index  |
 | email           | string    | not null, unique |
 | password_digest | string    | not null         |
 | location        | string    | not null         |
@@ -71,7 +71,7 @@
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
 | id          | bigint    | primary key     |
-| keyword     | string    | not null        |
+| keyword     | string    | not null, index |
 
 ## has many:
 * group_keywords
