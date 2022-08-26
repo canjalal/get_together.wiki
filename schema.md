@@ -15,7 +15,7 @@
 * suggested_groups (__groups__) through interests (__keywords__)
 * suggested_events (__events__) through interests (__keywords__)
 * joined_groups (__groups__) through members
-* events_attending (__events__) through through attendees through members
+* events_attending (__events__) through attendees through members
 
 # groups
 | Column Name    | Data Type | Details          |
