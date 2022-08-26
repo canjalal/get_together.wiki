@@ -14,8 +14,8 @@
 ## has many through:
 * suggested_groups (__groups__) through interests (__keywords__)
 * suggested_events (__events__) through interests (__keywords__)
-* joined_groups (__groups__) through members
-* events_attending (__events__) through attendees through members
+* joined_groups (__groups__) through memberships
+* events_attending (__events__) through signups through memberships
 
 # groups
 | Column Name    | Data Type | Details          |
@@ -35,11 +35,12 @@
 
 ## has many:
 * events
-* members (__users__)
+* memberships
 * group_keywords (__keywords__)
 
 ## has many through:
 * related groups (__groups__) through group_keywords (__keywords__)
+* members (__users__) through memberships
 
 # events
 | Column Name    | Data Type | Details         |
@@ -59,7 +60,9 @@
 
 ## has many:
 * event_topics (__keywords__)
-* attendees (__users__)
+
+## has many through:
+* attendees (__users__) through signups
 
 # keywords
 | Column Name | Data Type | Details         |
@@ -94,7 +97,7 @@
 * keyword
 * user
 
-# members
+# memberships
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
 | id          | bigint    | primary key |
@@ -111,7 +114,7 @@
 ## has many:
 * events_attending (__events)
 
-# attendees
+# signups
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
 | id          | bigint    | primary key |
