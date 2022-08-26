@@ -13,8 +13,8 @@
 * events
 * interests (__keywords__)
 ## has many through:
-* suggested groups (__groups__) through interests (__keywords__)
-* suggested events (__events__) through interests (__keywords__)
+* suggested_groups (__groups__) through interests (__keywords__)
+* suggested_events (__events__) through interests (__keywords__)
 
 # groups
 | Column Name    | Data Type | Details          |
@@ -53,7 +53,7 @@
 * group
 
 ## has many:
-* event topics (__keywords__)
+* event_topics (__keywords__)
 * attendees (__users__)
 
 # keywords
@@ -93,13 +93,18 @@
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
 | id          | bigint    | primary key |
-| member_id     | bigint    | foreign key |
+| member_id   | bigint    | foreign key |
 | title       | string    |             |
+| join_date   | date      |             |
+| last_visit  | date      | not null    |
 | group_id    | bigint    | foreign key |
 
 ## belongs to:
 * member (__user__)
 * group
+
+## has many:
+* events_attending (__events)
 
 # attendees
 | Column Name | Data Type | Details     |
