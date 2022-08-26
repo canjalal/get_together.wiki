@@ -16,7 +16,7 @@
 * saved_events
 ## has many through:
 * suggested_groups (__groups__) through interests (__keywords__)
-* suggested_events (__events__) through interests (__keywords__)
+* suggested_events (__events__) through event_topics through interests
 * joined_groups (__groups__) through memberships
 * events_attending (__events__) through signups through memberships
 * keywords through interests
