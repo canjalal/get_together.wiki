@@ -9,13 +9,13 @@
 | location        | string    | not null         |
 | user_photo_id   | bigint    | foreign key      |
 ## has many:
-* events
 * interests (__keywords__)
 * owned_groups (__groups__)
 ## has many through:
 * suggested_groups (__groups__) through interests (__keywords__)
 * suggested_events (__events__) through interests (__keywords__)
 * joined_groups (__groups__) through members
+* events_attending (__events__) through through attendees through members
 
 # groups
 | Column Name    | Data Type | Details          |
