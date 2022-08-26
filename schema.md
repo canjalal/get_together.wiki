@@ -70,7 +70,7 @@
 | id          | bigint    | primary key     |
 | keyword     | string    | not null        |
 
-## has one:
+## has many:
 * group_keywords
 * event_topics
 * interests
