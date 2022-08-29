@@ -12,9 +12,9 @@
 | updated_at      | datetime  | not null         |
 
 ## indexes
-index on __name__
-index on __email, unique: true__
-index on __session_token, unique: true__
+* index on __name__
+* index on __email, unique: true__
+* index on __session_token, unique: true__
 
 ## has many:
 * interests
@@ -44,7 +44,9 @@ index on __session_token, unique: true__
 | updated_at     | datetime  | not null         |
 
 ## indexes
-index on __name, unique: true__
+* index on __name, unique: true__
+* index on __zipcode__
+* __owner_id__ references __users__
 
 ## belongs to:
 * owner (__user__)
@@ -63,13 +65,19 @@ index on __name, unique: true__
 |----------------|-----------|-----------------|
 | id             | bigint    | primary key     |
 | title          | string    | not null, index |
-| date_time      | date      | not null, index |
+| date_time      | datetime  | not null, index |
 | duration       | float     | not null        |
-| event_photo_id | integer   |                 |
 | description    | text      | not null        |
 | online         | boolean   | not null        |
 | venue          | string    |                 |
 | group_id       | bigint    | foreign key     |
+| created_at     | datetime  | not null        |
+| updated_at     | datetime  | not null        |
+
+## indexes
+* index on __title__
+* index on __date_time__
+* __group_id__ references __groups__
 
 ## belongs to:
 * group
@@ -81,10 +89,15 @@ index on __name, unique: true__
 * attendees (__users__) through signups
 
 # keywords
-| Column Name | Data Type | Details         |
-|-------------|-----------|-----------------|
-| id          | bigint    | primary key     |
-| keyword     | string    | not null, index |
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | bigint    | primary key      |
+| keyword     | string    | not null, unique |
+| created_at  | datetime  | not null         |
+| updated_at  | datetime  | not null         |
+
+## indexes
+* index on __keyword, unique: true__
 
 ## has many:
 * group_keywords
@@ -96,13 +109,18 @@ index on __name, unique: true__
 * groups through group_keywords
 * users through interests
 
-
 # group_keywords
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
 | id          | bigint    | primary key     |
 | keyword_id  | string    | foreign key     |
 | group_id    | bigint    | foreign key     |
+| created_at  | datetime  | not null        |
+| updated_at  | datetime  | not null        |
+
+## indexes
+* __keyword_id__ references __keywords__
+* __group_id__ references __groups__
 
 ## belongs to:
 * keyword
@@ -114,6 +132,12 @@ index on __name, unique: true__
 | id          | bigint    | primary key     |
 | keyword_id  | bigint    | foreign key     |
 | user_id     | bigint    | foreign key     |
+| created_at  | datetime  | not null        |
+| updated_at  | datetime  | not null        |
+
+## indexes
+* __keyword_id__ references __keywords__
+* __user_id__ references __users__
 
 ## belongs to:
 * keyword
@@ -128,6 +152,12 @@ index on __name, unique: true__
 | join_date   | date      |             |
 | last_visit  | date      | not null    |
 | group_id    | bigint    | foreign key |
+| created_at  | datetime  | not null    |
+| updated_at  | datetime  | not null    |
+
+## indexes
+* __member_id__ references __users__
+* __group_id__ references __groups__
 
 ## belongs to:
 * member (__user__)
@@ -144,6 +174,12 @@ index on __name, unique: true__
 | rsvp_status | string    | not null    |
 | event_id    | bigint    | foreign key |
 | guest_count | integer   | not null    |
+| created_at  | datetime  | not null    |
+| updated_at  | datetime  | not null    |
+
+## indexes
+* __attendee_id__ references __users__ (this may be changed to reference memberships instead)
+* __event_id__ references __events__
 
 ## belongs to:
 * attendee (__user__)
@@ -157,6 +193,12 @@ RSVP can be either Going, Not Going, or Waitlisted
 | id          | bigint    | primary key |
 | event_id    | bigint    | foreign key |
 | user_id     | bigint    | foreign key |
+| created_at  | datetime  | not null    |
+| updated_at  | datetime  | not null    |
+
+## indexes
+* __event_id__ references __events__
+* __user_id__ references __users__
 
 ## belongs to:
 * event
@@ -168,6 +210,12 @@ RSVP can be either Going, Not Going, or Waitlisted
 | id          | bigint    | primary key     |
 | keyword_id  | string    | foreign key     |
 | event_id    | bigint    | foreign key     |
+| created_at  | datetime  | not null        |
+| updated_at  | datetime  | not null        |
+
+# indexes
+* __keyword_id__ references __keywords__
+* __event_id__ references __events__
 
 ## belongs to:
 * keyword
