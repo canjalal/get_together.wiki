@@ -6,8 +6,16 @@
 | name            | string    | not null, index  |
 | email           | string    | not null, unique |
 | password_digest | string    | not null         |
+| session_token   | string    | not null, unique |
 | location        | string    | not null         |
-| user_photo_id   | bigint    | foreign key      |
+| created_at      | datetime  | not null         |
+| updated_at      | datetime  | not null         |
+
+## indexes
+index on __name__
+index on __email, unique: true__
+index on __session_token, unique: true__
+
 ## has many:
 * interests
 * owned_groups (__groups__)
@@ -20,6 +28,7 @@
 * joined_groups (__groups__) through memberships
 * events_attending (__events__) through signups through memberships
 * keywords through interests
+
 # groups
 | Column Name    | Data Type | Details          |
 |----------------|-----------|------------------|
@@ -27,12 +36,16 @@
 | name           | string    | not null, unique |
 | description    | text      | not null         |
 | member_label   | string    |                  |
-| cover_photo_id | bigint    | foreign key      |
 | zipcode        | integer   | index            |
 | url            | string    |                  |
 | owner_id       | bigint    | foreign key      |
 | visibility     | boolean   | not null         |
-| creation_date  | date      | not null         |
+| created_at     | datetime  | not null         |
+| updated_at     | datetime  | not null         |
+
+## indexes
+index on __name, unique: true__
+
 ## belongs to:
 * owner (__user__)
 
