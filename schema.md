@@ -13,9 +13,7 @@
 
 ## indexes
 index on __name__
-
 index on __email, unique: true__
-
 index on __session_token, unique: true__
 
 ## has many:
