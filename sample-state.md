@@ -103,7 +103,8 @@
    },
    errors: {
      login: ["Incorrect username/password combination"],
-     permission: ["Only moderators can create an event"]
+     privilege: ["Only moderators can create an event"],
+     signup: ["You are limited to two guests at this event"]
    }
 }
 ```
