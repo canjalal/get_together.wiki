@@ -1,4 +1,6 @@
 # Minimum Viable Product List
+The website is intended to be a Meetup.com clone, which is a website that allows admin users to create groups, and allow everyone to join groups. Certain features will NOT be implemented, such as payment to become a group organizer. In other words, anyone will be able to create a group. Group membership will also be automatic, rather than requiring users to submit a petition that the group organizer created, and waiting for their approval. This is actually the default behavior.
+
 Here they are, in order of when features will be implemented.
 
 ## 1. Host on Heroku (1 day) (09/02/2022)
