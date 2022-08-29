@@ -32,18 +32,21 @@
             id: 1,
             name: "East Bay Extreme Knitters",
             owner_id: 2,
+            team: [1, 2],
             group_keywords: [1, 4]
           },
        4: {
             id: 4,
             name: "Pizza lovers in SF",
             owner_id: 4,
+            team: [4],
             group_keywords: [3]
             },
        5: {
             id: 5,
             name: "Oakland Windows 3.1 Enthusiasts",
             owner_id: 5,
+            team: [5],
             group_keywords: [2, 4]
           }
      },
