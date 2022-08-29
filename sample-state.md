@@ -2,25 +2,29 @@
 {
    entities: {
      users: {
-       1: { id: 1,
+       1: {
+            id: 1,
             name: "Jane Rabinowitz",
-            groups: [1, 2],
-            events: [1]
+            joined_groups: [1, 2],
+            events_attending: [1]
           },
-       2: { id: 2,
+       2: {
+            id: 2,
             name: "Lucius Malfoy",
-            groups: [1, 2],
-            events: [1, 17]
+            joined_groups: [1, 2],
+            events_attending: [1, 17]
            },
        4: {
             id: 4,
             name: "Tara Reid",
-            groups: [1, 4, 5],
-            events: []
+            joined_groups: [1, 4, 5],
+            events_attending: []
           }
      },
      groups: {
-       1: {id: 1, name: "East Bay Extreme Knitters"},
+       1: { 
+            id: 1,
+            name: "East Bay Extreme Knitters"},
        4: {id: 4, name: "Pizza lovers in SF" },
        5: {id: 5, name: "Oakland Windows 3.1 Enthusiasts" }
      },
@@ -31,6 +35,14 @@
        17: {id: 17, title: "June Knitting Sprint" }
      },
     
+   },
+   ui: {
+     loading: true/false,
+     modal: true/false
+   },
+   errors: {
+     login: ["Incorrect username/password combination"],
+     permission: ["Only moderators can create an event"]
    }
 }
 ```
