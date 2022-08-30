@@ -8,5 +8,5 @@ Welcome to the get_together wiki!
 + [Schema](schema)
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
-+ [Frontend Routes and Component Hierarchy](component-hierarchy)
++ [Frontend Routes and Component Hierarchy](frontend-routes-components)
 + [Wireframes](wireframes)
