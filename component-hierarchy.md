@@ -1,0 +1,32 @@
+Frontend Routes and Components
+* /
+    * NavBar
+    * Footer
+    * SearchForm
+* /login
+    * SessionForm
+* /signup
+    * SessionForm
+* /groups
+    * GroupFeed
+    * GroupItem
+* /groups/new
+    * GroupForm
+* /groups/:groupId
+    * GroupShow
+* /groups/:groupId/edit
+    * GroupEdit
+* /groups/:groupId/events/new
+    * EventForm
+* /groups/:groupId/users/
+    * MemberIndex
+* /users/:userId
+    * UserShow
+    * ProfileComponent
+* /events
+    * EventFeed
+    * EventItem
+* /events/:eventId
+    * EventShow
+* /events/:eventId/edit
+    * EventForm
