@@ -6,7 +6,7 @@ Welcome to the get_together wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Backend Routes](backend-routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Frontend Routes and Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
