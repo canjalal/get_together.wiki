@@ -1,6 +1,6 @@
 Frontend Routes and Components
-* /
-    * NavBar
+* `/`
+    * `NavBar`
     * Footer
     * SearchForm
 * /login
