@@ -20,11 +20,10 @@ Here they are, in order of when features will be implemented.
 * relevant forms and database setup
 * adding pictures, descriptions
 * allowing members to join or leave groups
-* allowing administrators to ban people or anoint them moderator status, with privileges
+* allowing group owner to ban people (remove their membership)
 
-## 4. Events and Posts (1 day) (09/08/2022)
+## 4. Events (1 day) (09/08/2022)
 * creation / deletion of events
-* posts on groups and on events by users
 
 ## 5. Search feature (2 days) (09/10/2022)
 * searching by date, type, distance, tags added to groups and events
@@ -40,6 +39,5 @@ Here they are, in order of when features will be implemented.
 * code snippets
 * sitemap
 
-## BONUS (if enough time): Messaging (2 days) (09/16/2022)
-* Messaging between users
-* allowing people to block each other
+## BONUS (if enough time): Posts (2 days) (09/16/2022)
+* Creation, deletion, and editing of posts on events/ groups
