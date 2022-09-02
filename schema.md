@@ -37,9 +37,7 @@
 | description    | text      | not null         |
 | member_label   | string    |                  |
 | zipcode        | integer   | index            |
-| url            | string    |                  |
 | owner_id       | bigint    | foreign key      |
-| visibility     | boolean   | not null         |
 | created_at     | datetime  | not null         |
 | updated_at     | datetime  | not null         |
 
