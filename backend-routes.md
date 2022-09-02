@@ -3,6 +3,7 @@
 # API Endpoints
 ## `session`
 * `POST /api/session` - login
+* `GET /api/session` - Get current user if someone is logged in
 * `DELETE /api/session` - logout
 
 ## `users`
