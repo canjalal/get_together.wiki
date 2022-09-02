@@ -166,9 +166,9 @@
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
 | id          | bigint    | primary key |
+| event_id    | bigint    | foreign key |
 | attendee_id | bigint    | foreign key |
 | rsvp_status | string    | not null    |
-| event_id    | bigint    | foreign key |
 | guest_count | integer   | not null    |
 | created_at  | datetime  | not null    |
 | updated_at  | datetime  | not null    |
