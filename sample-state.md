@@ -1,3 +1,111 @@
+With Join tables:
+```js
+{
+   entities: {
+     users: {
+       1: {
+            id: 1,
+            name: "Jane Rabinowitz",
+            email: "jane.d.rabinowitz@gmail.com",
+            location: "Los Angeles, CA"
+          },
+       2: {
+            id: 2,
+            name: "Lucius Malfoy"
+           },
+       3: {
+            id: 3,
+            name: "Francis Bacon",
+            email: "france.is.bacon@drake.com",
+            location: "Toronto, ON"
+          },
+       4: {
+            id: 4,
+            name: "Tara Reid",
+            
+          }
+     },
+     groups: {
+       1: { 
+            id: 1,
+            name: "East Bay Extreme Knitters",
+            ownerId: 2
+          },
+       4: {
+            id: 4,
+            name: "Pizza lovers in SF",
+            ownerId: 4
+            },
+       5: {
+            id: 5,
+            name: "Oakland Windows 3.1 Enthusiasts",
+            description: "Come and celebrate the OS that changed computing forever.",
+            member_label: "progman",
+            zipcode: "94608",
+            ownerId: 5,
+
+          }
+     },
+     events: {
+       1: {
+            id: 1,
+            title: "July North Beach Pizza Get Together",
+            groupId: 4,
+            topics: [3]
+          },
+       2: {
+            id: 2,
+            title: "MS-DOS 6.22 Jam Session",
+            groupId: 5,
+            topics: [2]
+          },
+       3: {
+            id: 3,
+            title: "Battle of the Deep Dish",
+            groupId: 4,
+            topics: [3, 4]
+          },
+       9: {
+            id: 9,
+            title: "June Knitting Sprint",
+            groupId: 1,
+            topics: [1]
+          }
+     },
+     keywords: {
+       1: {
+            id: 1,
+            name: "knitting"
+          },
+       2: {
+            id: 2,
+            name: "tech"
+          },
+       3: {
+            id: 3,
+            name: "food"
+          },
+       4: {
+            id: 4,
+            name: "East Bay"
+          }
+     }
+   },
+   ui: {
+     loading: true/false,
+     modal: true/false
+   },
+   errors: {
+     login: ["Incorrect username/password combination"],
+     privilege: ["Only moderators can create an event"],
+     signup: ["You are limited to two guests at this event"]
+   },
+   session: [currentUserId: 2]
+}
+```
+
+
+Without join tables:
 ```js
 {
    entities: {
