@@ -21,7 +21,6 @@
 * owned_groups (__groups__)
 * memberships
 * signups
-* saved_events
 ## has many through:
 * suggested_groups (__groups__) through interests (__keywords__)
 * suggested_events (__events__) through event_topics through interests
