@@ -22,10 +22,10 @@ Here they are, in order of when features will be implemented.
 * allowing members to join or leave groups
 * allowing group owner to ban people (remove their membership)
 
-## 4. Events (1 day) (09/08/2022)
+## 4. Events (2 day) (09/09/2022)
 * creation / deletion /edit of events
 
-## 5. Search feature (2 days) (09/10/2022)
+## 5. Search feature (1 days) (09/10/2022)
 * searching by date, type, distance, tags added to groups and events
 
 ## 6. Events / Notifications feed (1 day) (09/11/2022)
