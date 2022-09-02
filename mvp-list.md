@@ -16,14 +16,14 @@ Here they are, in order of when features will be implemented.
 * React rendering that depends on logged-in status
 
 ## 3. Groups (2 days) (09/07/2022)
-* Creating, administrating of groups
+* Creating, updating (by admin) of groups
 * relevant forms and database setup
 * adding pictures, descriptions
 * allowing members to join or leave groups
 * allowing group owner to ban people (remove their membership)
 
 ## 4. Events (1 day) (09/08/2022)
-* creation / deletion of events
+* creation / deletion /edit of events
 
 ## 5. Search feature (2 days) (09/10/2022)
 * searching by date, type, distance, tags added to groups and events
