@@ -184,23 +184,6 @@
 
 RSVP can be either Going, Not Going, or Waitlisted
 
-# saved_events
-| Column Name | Data Type | Details     |
-|-------------|-----------|-------------|
-| id          | bigint    | primary key |
-| event_id    | bigint    | foreign key |
-| user_id     | bigint    | foreign key |
-| created_at  | datetime  | not null    |
-| updated_at  | datetime  | not null    |
-
-## indexes
-* __event_id__ references __events__
-* __user_id__ references __users__
-
-## belongs to:
-* event
-* user
-
 # event_topics
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
