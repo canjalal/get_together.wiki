@@ -185,21 +185,21 @@ With Join tables:
      signups: {
        1: {
             id: 1,
-            eventId: 1
+            eventId: 1,
             attendeeId: 1,
             rsvp_status: "going",
             guest_count: 0
           },
        2: {
             id: 2,
-            eventId: 1
+            eventId: 1,
             attendeeId: 2,
             rsvp_status: "going",
             guest_count: 0
           },
        3: {
             id: 3,
-            eventId: 9
+            eventId: 9,
             attendeeId: 2,
             rsvp_status: "going",
             guest_count: 2
