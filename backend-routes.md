@@ -8,18 +8,18 @@
 
 ## `users`
 * `POST /api/users` - sign up
-* `GET /api/users/:userId` - get user's information
-* `PATCH /api/users/:userId` - update user's information
+* `GET /api/users/:user_id` - get user's information
+* `PATCH /api/users/:user_id` - update user's information
 
 ## `groups`
 * `POST /api/groups` - create new group
-* `GET /api/groups/:groupID` - return group's info
-* `PATCH /api/groups/:groupID` - update group's information
-* `GET /api/groups/:groupID/users` - get index of group's users
+* `GET /api/groups/:group_id` - return group's info
+* `PATCH /api/groups/:group_id` - update group's information
+* `GET /api/groups/:group_id/users` - get index of group's users
 * `GET /api/groups/` - return list of user's groups
 
 ## `events`
 * `POST /api/events` - create new event
-* `GET /api/events/:eventId` - return event's info
-* `PATCH /api/events/:eventId` - update event
+* `GET /api/events/:event_id` - return event's info
+* `PATCH /api/events/:event_id` - update event
 * `GET /api/events/` - return index of user's events
