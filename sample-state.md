@@ -150,35 +150,30 @@ With Join tables:
             id: 1,
             memberId: 1,
             groupId: 4,
-            lastVisit: Tue, 29 Jul 2022 01:00:00.000000000 UTC +00:00,
             joinDate: Tue, 21 Jul 2021 01:00:00.000000000 UTC +00:00            
           },
        2: {
             id: 2,
             memberId: 1,
             groupId: 1,
-            lastVisit: Tue, 27 Jul 2022 01:00:00.000000000 UTC +00:00,
             joinDate: Tue, 20 Jul 2021 01:00:00.000000000 UTC +00:00
           },
        3: {
             id: 3,
             memberId: 1,
             groupId: 1,
-            lastVisit: Tue, 27 Jul 2022 01:00:00.000000000 UTC +00:00,
             joinDate: Tue, 20 Jul 2021 01:00:00.000000000 UTC +00:00
           },
        4: {
             id: 4,
             memberId: 2,
             groupId: 1,
-            lastVisit: Wed, 27 Aug 2022 01:00:00.000000000 UTC +00:00,
             joinDate: Tue, 20 Jul 2021 01:00:00.000000000 UTC +00:00
           },
        5: {
             id: 5,
             memberId: 4,
             groupId: 1,
-            lastVisit: Thu, 1 Aug 2022 01:00:00.000000000 UTC +00:00,
             joinDate: Tue, 20 Apr 2021 01:00:00.000000000 UTC +00:00
           }
      },
@@ -222,7 +217,9 @@ With Join tables:
      privilege: ["Only moderators can create an event"],
      signup: ["You are limited to two guests at this event"]
    },
-   session: [currentUserId: 2]
+   session: { 
+     userId: 2
+   }
 }
 ```
 
