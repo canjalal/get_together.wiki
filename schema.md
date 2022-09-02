@@ -146,7 +146,6 @@
 |-------------|-----------|-------------|
 | id          | bigint    | primary key |
 | member_id   | bigint    | foreign key |
-| title       | string    |             |
 | join_date   | date      |             |
 | last_visit  | date      | not null    |
 | group_id    | bigint    | foreign key |
