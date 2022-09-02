@@ -13,9 +13,8 @@
 
 ## `groups`
 * `POST /api/groups` - create new group
-* `GET /api/groups/:group_id` - return group's info
-* `PATCH /api/groups/:group_id` - update group's information
-* `GET /api/groups/:group_id/users` - get index of group's users
+* `GET /api/groups/:group_id` - return group's info, including users
+* `PATCH /api/groups/:group_id/` - update group's information
 * `GET /api/groups/` - return list of user's groups
 
 ## `events`
@@ -23,3 +22,6 @@
 * `GET /api/events/:event_id` - return event's info
 * `PATCH /api/events/:event_id` - update event
 * `GET /api/events/` - return index of user's events
+
+## `keywords`
+* `GET /keywords` - return index of keywords
