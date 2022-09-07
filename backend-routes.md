@@ -15,7 +15,7 @@
 * `POST /api/groups` - create new group
 * `GET /api/groups/:group_id` - return group's info, including users
 * `PATCH /api/groups/:group_id/` - update group's information
-* `GET /api/groups/` - return list of user's groups
+* `GET /api/groups/` - return list of user's groups (joined groups)
 
 ## `events`
 * `POST /api/events` - create new event
