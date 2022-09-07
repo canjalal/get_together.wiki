@@ -2,7 +2,7 @@ Welcome to the get_together wiki!
 
 # Get Together Proposal
 
-[Get Together Heroku]() (this link doesn't work yet !!!)
+[Get Together Heroku](https://get-together-and.herokuapp.com/) (this link doesn't work yet !!!)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
