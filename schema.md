@@ -35,7 +35,7 @@
 | name           | string    | not null, unique |
 | description    | text      | not null         |
 | member_label   | string    |                  |
-| zipcode        | integer   | index            |
+| location       | string    | index            |
 | owner_id       | bigint    | foreign key      |
 | created_at     | datetime  | not null         |
 | updated_at     | datetime  | not null         |
