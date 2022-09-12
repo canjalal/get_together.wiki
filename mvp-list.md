@@ -19,25 +19,13 @@ Here they are, in order of when features will be implemented.
 * Creating, updating (by admin) of groups
 * relevant forms and database setup
 * adding pictures, descriptions
+* Deleting groups by organizer
+
+## 4.) Memberships (2 days) (09/14/2022)
+* Users get feed of available groups on their page
 * allowing members to join or leave groups
 * allowing group owner to ban people (remove their membership)
 
-## 4. Events (2 day) (09/09/2022)
-* creation / deletion /edit of events
-
-## 5. Search feature (1 days) (09/10/2022)
-* searching by date, type, distance, tags added to groups and events
-
-## 6. Events / Notifications feed (1 day) (09/11/2022)
-* feed of upcoming events
-* feed includes suggested events (based on aligned interests)
-* notifications feed of when groups announce new events / new groups created with user's interests
-
-## 7. Production README (1 day) (09/14/2022)
-* instructions
-* screenshots
-* code snippets
-* sitemap
-
-## BONUS (if enough time): Posts (2 days) (09/16/2022)
-* Creation, deletion, and editing of posts on events/ groups
+## 5.) Events (2 days) (09/16/2022)
+* Events accessible on each group's page
+* Members may sign up for events
