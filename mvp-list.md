@@ -21,7 +21,7 @@ Here they are, in order of when features will be implemented.
 * adding pictures, descriptions
 * Deleting groups by organizer
 
-4.) Editing Group Cover Image (1 day)
+## 4.) Editing Group Cover Image (1 day)
 * patch request
 * modal
 * use of file reader API and special thunk action creator
