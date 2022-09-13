@@ -21,11 +21,20 @@ Here they are, in order of when features will be implemented.
 * adding pictures, descriptions
 * Deleting groups by organizer
 
-## 4.) Memberships (2 days) (09/14/2022)
+4.) Editing Group Cover Image (1 day)
+* patch request
+* modal
+* use of file reader API and special thunk action creator
+
+## 5.) Memberships (2 days) (09/14/2022)
 * Users get feed of available groups on their page
 * allowing members to join or leave groups
 * allowing group owner to ban people (remove their membership)
 
-## 5.) Events (2 days) (09/16/2022)
+## 6.) Events (2 days) (09/16/2022)
 * Events accessible on each group's page
 * Members may sign up for events
+
+## 7.) Search (1 day) (09/17/2022)
+* Search for groups
+* backend query
