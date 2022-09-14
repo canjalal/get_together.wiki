@@ -23,9 +23,8 @@
 * signups
 ## has many through:
 * suggested_groups (__groups__) through interests (__keywords__)
-* suggested_events (__events__) through event_topics through interests
 * joined_groups (__groups__) through memberships
-* events_attending (__events__) through signups through memberships
+* events_attending (__events__) through signups
 * keywords through interests
 
 # groups
@@ -79,9 +78,6 @@
 ## belongs to:
 * group
 
-## has many:
-* event_topics (__keywords__)
-
 ## has many through:
 * attendees (__users__) through signups
 
@@ -98,11 +94,9 @@
 
 ## has many:
 * group_keywords
-* event_topics
 * interests
 
 ## has many through:
-* events through event_topics
 * groups through group_keywords
 * users through interests
 
@@ -159,9 +153,6 @@
 * member (__user__)
 * group
 
-## has many:
-* events_attending (__events)
-
 # signups
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
@@ -169,33 +160,15 @@
 | event_id    | bigint    | foreign key |
 | attendee_id | bigint    | foreign key |
 | rsvp_status | string    | not null    |
-| guest_count | integer   | not null    |
 | created_at  | datetime  | not null    |
 | updated_at  | datetime  | not null    |
 
 ## indexes
-* __attendee_id__ references __users__ (this may be changed to reference memberships instead)
+* __attendee_id__ references __users__
 * __event_id__ references __events__
 
 ## belongs to:
 * attendee (__user__)
 * event
 
-RSVP can be either Going, Not Going, or Waitlisted
-
-# event_topics
-| Column Name | Data Type | Details         |
-|-------------|-----------|-----------------|
-| id          | bigint    | primary key     |
-| keyword_id  | string    | foreign key     |
-| event_id    | bigint    | foreign key     |
-| created_at  | datetime  | not null        |
-| updated_at  | datetime  | not null        |
-
-# indexes
-* __keyword_id__ references __keywords__
-* __event_id__ references __events__
-
-## belongs to:
-* keyword
-* event
+RSVP can be either "going" or "not"
