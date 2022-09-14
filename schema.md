@@ -81,6 +81,9 @@
 ## has many through:
 * attendees (__users__) through signups
 
+Duration is in minutes, may be between 5 and 1440 (a full day)
+date_time must be in the future
+
 # keywords
 | Column Name | Data Type | Details          |
 |-------------|-----------|------------------|
