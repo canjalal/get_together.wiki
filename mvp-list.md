@@ -28,10 +28,11 @@ Here they are, in order of when features will be implemented.
 
 ## 5.) Events (2 days) (09/16/2022)
 * Events accessible on each group's page
-* Members may sign up for events
+* Organizers may create and edit events
 
-## 6.) Search (1 day) (09/17/2022)
-* Search for groups
-* backend query
+## 6.) Signups (2 days) (Sprint) (not done yet)
+* Members may sign up for events
+* Members may change their RSVP to not going
+* Members may see all events they are signed up for.
 
 ## 7.) Production README
