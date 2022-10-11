@@ -24,7 +24,6 @@ Here they are, in order of when features will be implemented.
 ## 4.) Memberships (2 days) (09/14/2022)
 * Users get feed of available groups on their page
 * allowing members to join or leave groups
-* allowing group owner to ban people (remove their membership)
 
 ## 5.) Events (2 days) (09/16/2022)
 * Events accessible on each group's page
@@ -33,6 +32,5 @@ Here they are, in order of when features will be implemented.
 ## 6.) Signups (2 days) (Sprint) (not done yet)
 * Members may sign up for events
 * Members may change their RSVP to not going
-* Members may see all events they are signed up for.
 
 ## 7.) Production README
