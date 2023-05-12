@@ -41,7 +41,7 @@
 
 ## indexes
 * index on __name, unique: true__
-* index on __zipcode__
+* index on __location__
 * __owner_id__ references __users__
 
 ## belongs to:
